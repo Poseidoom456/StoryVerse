@@ -105,7 +105,7 @@ export default async function Reader({ params, searchParams }) {
           {!single && <><span className="category-label">Бүлэг {current.position}</span><h2>{current.title}</h2></>}
           {body != null ? <div className="prose">{body}</div> : <div className="paywall">
             <LockKeyhole size={24} /><h3>{single ? 'Төлбөртэй бүтээл' : 'Төлбөртэй бүлэг'}</h3><p>Унших эрхийн үнэ {formatPrice(current.price)}.</p>
-            <Link className="button" href={user ? `/checkout/${current.id}` : withQuery('/login', 'next', `/checkout/${current.id}`)}>{user ? 'Төлбөрийн мэдээлэл' : 'Нэвтрээд үргэлжлүүлэх'}</Link>
+            <Link className="button" href={user ? `/checkout/${current.id}` : withQuery('/login', 'next', `/checkout/${current.id}`)}>{user ? 'QR төлбөр' : 'Нэвтрээд үргэлжлүүлэх'}</Link>
           </div>}
           {!single && <div className="chapter-navigation">{index > 0 && <Link href={chapterPath(chapters[index - 1])}><ArrowLeft size={16} /> Өмнөх бүлэг</Link>}
             {index < chapters.length - 1 && <Link href={chapterPath(chapters[index + 1])}>Дараагийн бүлэг <ArrowRight size={16} /></Link>}</div>}

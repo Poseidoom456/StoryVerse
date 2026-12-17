@@ -205,6 +205,8 @@ textarea { width: 100%; resize: vertical; }
 .chapter-navigation a { display: inline-flex; align-items: center; gap: 5px; color: var(--wine); font-weight: 650; }
 .paywall { display: grid; justify-items: center; gap: 9px; text-align: center; padding: 26px 13px; border: 1px solid var(--line); background: var(--info); border-radius: 8px; color: var(--info-ink); }
 .checkout-amount { font: bold 2rem var(--serif); color: var(--wine); margin: 12px 0; }
+.checkout-invoice { display: grid; justify-items: center; gap: 8px; text-align: center; }
+.payment-qr { display: block; width: min(240px, 100%); height: auto; padding: 8px; border-radius: 8px; background: #fff; }
 .discussion { margin-top: 19px; }
 .discussion > .subtle { margin-top: 9px; }
 .comment-form { display: grid; gap: 6px; margin: 10px 0; }
